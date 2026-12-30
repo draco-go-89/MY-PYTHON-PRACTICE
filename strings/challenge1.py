@@ -5,7 +5,7 @@ name = input("Enter you name: ")
 
 
 # print("Total Characters: ", lenght)
-# line 7 is more simple with line 2
+# line 7 is more simple than line 2
 
 print(f"Your name has {len(name)} characters")
 

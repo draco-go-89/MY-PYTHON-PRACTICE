@@ -16,5 +16,6 @@ students = [
 print(students[0]["name"])
 print(students[0]["age"])
 
+print("---------")
 for student in students:
     print(student["name"])

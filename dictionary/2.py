@@ -14,12 +14,13 @@ print(student["course"])
 print(student["city"])  #this code was written after addning a new value city
 
 # for pop()
-# student = {
-#     "name": "Dhrubo",
-#     "age": 20,
-#     "city": "Delhi"
-# }
+print(" ")
+student = {
+    "name": "Dhrubo",
+    "age": 20,
+    "city": "Delhi"
+}
 
-# student.pop("city")
+student.pop("city")
 
-# print(student)
+print(student)

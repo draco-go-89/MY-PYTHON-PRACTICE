@@ -5,4 +5,4 @@ if age >= 18:
     if have_ticket:
         print("You can enter the concert")
 else:
-    print("You need a ticket to enter the concert")
+    print("You cannot enter the concert")

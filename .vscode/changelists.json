@@ -3,9 +3,19 @@
     {
       "name": "Default",
       "files": [
-        "general/textloop.py",
         ".vscode/changelists.json",
-        "general/count_output.txt"
+        "day1/script2.py",
+        "day1/part32.py",
+        "day1/part31.py",
+        "dictionary/dictionary_+_function/6.py",
+        "dictionary/2.py",
+        "loop/part44.py",
+        "loop/while2.py",
+        "loop/while21.py",
+        "strings/1.py",
+        "strings/4.py",
+        "strings/challenge1.py",
+        "strings/challenge2.py"
       ]
     }
   ],
